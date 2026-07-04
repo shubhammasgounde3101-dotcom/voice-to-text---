@@ -1,0 +1,6 @@
+reqirements.text
+SpeechRecognition
+PyAutoGUI
+keyboard
+Pillow
+PyAudio
